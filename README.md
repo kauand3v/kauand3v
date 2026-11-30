@@ -1,253 +1,126 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3B82F6&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Kauan+%F0%9F%91%8B;Software+Developer+%26+Founder;Building+K3V+Labs;Backend+%7C+Frontend+%7C+AI;Go+%7C+Rust+%7C+Python+%7C+Java;Exploring+Distributed+Systems+%26+AI" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3B82F6&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Kauan+%F0%9F%91%8B;Software+Developer+%26+Founder;Building+K3V+Labs;Systems+%7C+AI+Infrastructure+%7C+Backend;Go+%7C+Rust+%7C+Python+%7C+TypeScript" alt="Typing SVG" />
   </a>
 
-  <p><b>Building software products, exploring complex systems, and turning ideas into technology.</b></p>
-  <p>📍 Brazil (UTC-3) | 🌎 Open to International Opportunities</p>
+  <p><b>Building independent software products, exploring complex systems, and turning technical ideas into commercial solutions.</b></p>
+  
+  <p>📍 Brazil (UTC-3) | 🌎 Fluent in English | 🚀 Open to Global Roles</p>
+
+  <a href="https://linkedin.com/in/kauan-oliveira-324264378/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:kauandias747474@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/kauand3v?tab=repositories">
+    <img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
+  </a>
 </div>
 
+<br/>
 
+### 👨‍💻 About Me
 
-Software Developer | Founder of K3V Labs | Backend, Frontend, AI & Systems Engineering
+I am a **Software Developer and Founder of K3V Labs**, focused on building high-performance backends, AI infrastructure, and secure distributed systems. With a strong foundation in Go, Rust, and Python, I approach software engineering with a product mindset—prioritizing reliability, scalability, and actual business value.
 
-Building software products, exploring complex engineering challenges, and turning technical ideas into practical solutions.
+Currently, I'm dedicated to developing, packaging, and commercializing independent software products for the international market.
 
-I work across different areas of software development, from backend architecture and distributed systems to frontend applications, AI infrastructure, and real-time technologies.
+- 🏗️ **K3V Labs:** Building an independent software brand focused on developer tools and infrastructure.
+- 🧠 **KoreAI:** Developing a multi-agent AI orchestration platform for complex document workflows.
+- ⚙️ **Amphi:** Engineering a cross-platform security and observability core (Linux & Windows).
 
-📍 Brazil (UTC-3) · Open to International Opportunities
+<br/>
 
-<div align="center">""GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/kauand3v)
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)" (https://www.linkedin.com/in/kauan-oliveira-324264378/)
+### 🚀 Featured Products (K3V Labs)
 
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🧠 KoreAI</h3>
+      <b>Multi-Agent AI Orchestration</b><br/>
+      A platform designed for intelligent document analysis and structured workflows. Uses Python, Redis, and Qdrant to orchestrate specialized agents, secure tool execution, and RAG implementations.
+    </td>
+    <td width="50%">
+      <h3>⚙️ Amphi</h3>
+      <b>Infrastructure Security & Observability</b><br/>
+      A cross-platform (Linux/Windows) operations intelligence tool. Designed to monitor infrastructure behavior, collect telemetry, and provide controlled operational responses.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🛡️ Tenentis-OS</h3>
+      <b>Secure Multi-Tenant SaaS Architecture</b><br/>
+      A backend foundation focused on absolute data isolation. Implements PostgreSQL Row-Level Security (RLS), JSONB dynamic schemas, and a Zero-Trust architecture for B2B applications.
+    </td>
+    <td width="50%">
+      <h3>🌐 Lume-Gateway</h3>
+      <b>High-Performance API Gateway</b><br/>
+      A Go-based gateway exploring rate limiting, circuit breakers, and resilient routing. Designed for high-concurrency environments and microservices.
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### 🔬 Systems Engineering & Research
+
+I also explore deep systems engineering and distributed architectures through experimental projects:
+
+- **[TitanDB](https://github.com/kauand3v/titan-db):** A distributed key-value store built from scratch in Go, implementing Raft consensus and custom binary RPC.
+- **[Pulse-Ops](https://github.com/kauand3v/Pulse-Ops):** Real-time operations monitoring using WebSockets, Redis Pub/Sub, and Go.
+- **[LatticeSync](https://github.com/kauand3v/LatticeSync):** Offline-first data synchronization engine using CRDTs (TypeScript).
+- **[KnotPay](https://github.com/kauand3v/KnotPay):** Polyglot event-driven architecture for financial orchestration.
+
+<br/>
+
+### 🛠️ Core Tech Stack
+
+<div align="center">
+  <b>Languages</b><br/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <br/><br/>
+  
+  <b>Infrastructure & Data</b><br/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Qdrant-243B53?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </div>
 
-👨‍💻 About Me
+<br/>
 
-I'm a software developer interested in building systems, understanding complex engineering problems, and developing independent technology products.
+### 🧠 Engineering Philosophy
 
-My experience and interests span multiple areas of software engineering, including backend and frontend development, infrastructure, artificial intelligence, distributed systems, and application architecture.
+- **Business Value First:** Code is a tool to solve real problems. I build with a product mindset.
+- **Right Tool for the Job:** Choosing between Go, Rust, or Python based on performance and architectural needs, not hype.
+- **Reliability & Security:** Building systems that fail safely, isolate data, and can be trusted in production.
+- **Continuous Iteration:** Validating hypotheses quickly, learning from failures, and shipping.
 
-I enjoy working with different programming languages and technologies, exploring their strengths, and choosing the right tools for each engineering challenge.
+<br/>
 
-Currently, I'm building K3V Labs, an independent software development initiative focused on researching, developing, and commercializing software products.
+### 📊 GitHub Analytics
 
-Current Focus
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kauand3v&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Kauan's GitHub Statistics" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kauand3v&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" height="165" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kauand3v&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" height="165" />
+  <img src="https://github-profile-trophy.vercel.app/?username=kauand3v&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies" height="165" />
+  <br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kauand3v&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph" />
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=kauand3v&label=Profile%20Views&color=3B82F6&style=flat" alt="Profile Views" />
+</div>
 
-- 🧠 KoreAI: Multi-agent AI orchestration and intelligent document workflows.
-- ⚙️ Amphi: Infrastructure security, observability, and operations intelligence.
-- 🏗️ K3V Labs: Developing independent software products for international markets.
-- 🔬 Systems Engineering: Exploring distributed architectures, reliability, performance, and infrastructure.
+<br/>
 
----
+### 🤝 Let's Connect
 
-🛠️ Tech Stack & Technologies
+I'm always open to discussing software architecture, AI infrastructure, distributed systems, and entrepreneurship. Whether you're looking for technical collaboration, product feedback, or global opportunities, feel free to reach out.
 
-Programming Languages
-
-Languages I have worked with:
-
-<div align="center">"Go" (https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-"Rust" (https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-"TypeScript" (https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-"C" (https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-"C++" (https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-"Java" (https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-"Ruby" (https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
-"C#" (https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-
-</div>Backend Development
-
-- API Design and Development
-- REST APIs
-- WebSockets
-- Service Architecture
-- Event-Driven Systems
-- Authentication and Authorization
-- Distributed Systems Concepts
-
-Frontend Development
-
-- Web Application Development
-- User Interface Development
-- Frontend-Backend Integration
-- Real-Time Interfaces
-- Application Architecture
-
-Databases & Data Infrastructure
-
-<div align="center">"PostgreSQL" (https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-"Redis" (https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-"Qdrant" (https://img.shields.io/badge/Qdrant-243B53?style=for-the-badge&logo=qdrant&logoColor=white)
-
-</div>AI & Intelligent Systems
-
-- Large Language Models (LLMs)
-- Multi-Agent Architectures
-- Retrieval-Augmented Generation (RAG)
-- Vector Search
-- AI Tool Integration
-- Context Management
-- AI-Oriented Automation
-
-Infrastructure & Development Tools
-
-<div align="center">"Docker" (https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-"Linux" (https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-"VS Code" (https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-</div>---
-
-🏢 K3V Labs
-
-Independent Software Development & Technology
-
-K3V Labs is my independent technology initiative, focused on building software products that solve practical problems through engineering, automation, and modern software architecture.
-
-The initiative explores several technology domains:
-
-- AI Infrastructure
-- Backend Systems
-- Distributed Computing
-- Infrastructure Monitoring
-- API Management
-- Data Synchronization
-- Developer Tools
-
-The current development priorities are Amphi and KoreAI.
-
----
-
-🚀 Featured Projects
-
-⭐ Main Projects
-
-"Amphi" (https://github.com/kauand3v/Amphi)
-
-Infrastructure Security, Observability & Operations Intelligence
-
-Amphi is an infrastructure-focused project exploring the integration of system monitoring, security analysis, behavioral intelligence, and operational management.
-
-The project aims to provide a unified architecture for understanding infrastructure behavior, identifying suspicious activity, collecting telemetry, and supporting controlled operational responses.
-
-Current status:
-
-- Functional local Python demo.
-- Initial system monitoring capabilities.
-- Ongoing MVP development.
-- Cross-platform support is a development objective.
-
-Future exploration:
-
-- eBPF-based telemetry.
-- Behavioral threat analysis.
-- Centralized fleet management.
-- Advanced response capabilities.
-
-Status: Pre-alpha / Active Development.
-
-"KoreAI" (https://github.com/kauand3v/KoreAI)
-
-Multi-Agent AI Orchestration Platform
-
-KoreAI explores the coordination of specialized AI agents to handle complex tasks through structured execution, context management, and external tool integration.
-
-The project focuses on reducing the limitations of isolated LLM interactions through multi-agent workflows and modular architecture.
-
-Technologies and architectural components explored include:
-
-- Python-based orchestration.
-- Redis for state management.
-- Qdrant for vector retrieval.
-- Multiple LLM provider integrations.
-- Tool execution and workflow coordination.
-
-Its intended applications include intelligent document analysis, structured information extraction, and automated workflows.
-
-Status: Active Development.
-
----
-
-⚡ Infrastructure & Backend Engineering
-
-"Lume-Gateway" (https://github.com/kauand3v/Lume-Gateway)
-
-API Gateway & Traffic Management
-
-A Go-based API gateway project exploring request routing, rate limiting, circuit breakers, health checks, and resilient communication between services.
-
-"Pulse-Ops" (https://github.com/kauand3v/Pulse-Ops)
-
-Real-Time Operations Monitoring
-
-An event-driven monitoring platform exploring real-time infrastructure visibility through Go, WebSockets, Redis, and modern dashboard technologies.
-
-"Tenentis-OS" (https://github.com/kauand3v/Tenentis-Os)
-
-Multi-Tenant SaaS Architecture
-
-A backend architecture project focused on tenant isolation, PostgreSQL Row-Level Security (RLS), and security-oriented application design.
-
----
-
-🔄 Data, Storage & Polyglot Systems
-
-"LatticeSync" (https://github.com/kauand3v/LatticeSync)
-
-Offline-First Data Synchronization
-
-A synchronization engine exploring CRDT-based approaches to data consistency, conflict resolution, and distributed collaboration.
-
-"TitanDB" (https://github.com/kauand3v/titan-db)
-
-Distributed Key-Value Storage Research
-
-An experimental database project written in Go, exploring storage architecture, networking, custom binary protocols, and distributed consensus concepts.
-
-"KnotPay" (https://github.com/kauand3v/KnotPay)
-
-Polyglot Software Architecture
-
-A project exploring a multi-language architecture involving Python, Ruby, and Laravel, with an emphasis on service orchestration and data processing.
-
----
-
-🧠 Engineering Philosophy
-
-I believe software engineering is about more than writing code.
-
-My approach is based on a few principles:
-
-- Understand the problem before designing the solution.
-- Study existing technologies instead of reinventing everything.
-- Choose technologies based on engineering requirements.
-- Prioritize reliability, maintainability, and security.
-- Build small implementations and validate ideas.
-- Consider the user and business perspective, not just the technical side.
-- Continuously learn and experiment with different technologies.
-
----
-
-📊 GitHub Analytics
-
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=kauand3v&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Kauan's GitHub Statistics" height="165" /><img src="https://github-readme-streak-stats.herokuapp.com/?user=kauand3v&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" height="165" /><br/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kauand3v&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" height="165" /><br/><img src="https://github-profile-trophy.vercel.app/?username=kauand3v&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies" /><br/><img src="https://github-readme-activity-graph.vercel.app/graph?username=kauand3v&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph" /><br/><img src="https://komarev.com/ghpvc/?username=kauand3v&label=Profile%20Views&color=3B82F6&style=flat" alt="Profile Views" /></div>---
-
-🤝 Let's Connect
-
-I'm always interested in connecting with developers, engineers, founders, and people passionate about technology.
-
-I enjoy discussing:
-
-- Software Architecture
-- Backend & Frontend Engineering
-- Artificial Intelligence
-- Distributed Systems
-- Infrastructure & Security
-- Entrepreneurship and Independent Software Products
-
-I'm open to meaningful technical conversations, knowledge exchange, and potential collaborations.
-
-Let's build something meaningful.
+**Let's build something meaningful.**
