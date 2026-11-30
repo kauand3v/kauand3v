@@ -20,7 +20,7 @@ I work across different areas of software development, from backend architecture
 <div align="center">""GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/kauand3v)
 ""LinkedIn" (https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)" (https://www.linkedin.com/in/kauan-oliveira-324264378/)
 
-</div>---
+</div>
 
 👨‍💻 About Me
 
