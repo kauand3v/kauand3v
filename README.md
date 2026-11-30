@@ -94,6 +94,19 @@ I also explore deep systems engineering and distributed architectures through ex
 
 <br/>
 
+🌐 Languages Explored & Technical Familiarity
+
+Beyond the languages I actively use, I also explore other programming languages to understand their syntax, paradigms, ecosystems, and technical strengths.
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white" alt="Ruby" />
+</div>My goal is to build familiarity with different technologies, understand their strengths, and be able to explore and adopt them whenever a project or technical requirement calls for it.
+
+
 ### 🧠 Engineering Philosophy
 
 - **Business Value First:** Code is a tool to solve real problems. I build with a product mindset.
