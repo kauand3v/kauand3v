@@ -22,7 +22,7 @@
 
 ### 👨‍💻 About Me
 
-I am a **Software Developer and Founder of K3V Labs**, focused on building high-performance backends, AI infrastructure, and secure distributed systems. With a strong foundation in Go, Rust, and Python, I approach software engineering with a product mindset—prioritizing reliability, scalability, and actual business value.(Currently operating under the name K3V Labs, this independent software initiative may evolve and adopt a new identity in the future.)
+I am a **I'm a 19-year-old self-taught Software Developer and Founder of K3V Labs**, focused on building high-performance backends, AI infrastructure, and secure distributed systems. With a strong foundation in Go, Rust, and Python, I approach software engineering with a product mindset—prioritizing reliability, scalability, and actual business value.(Currently operating under the name K3V Labs, this independent software initiative may evolve and adopt a new identity in the future.)
 
 Currently, I'm dedicated to developing, packaging, and commercializing independent software products for the international market.
 
