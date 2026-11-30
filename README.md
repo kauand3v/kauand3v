@@ -5,7 +5,7 @@
 
   <p><b>Building independent software products, exploring complex systems, and turning technical ideas into commercial solutions.</b></p>
   
-  <p>📍 Brazil (UTC-3) | 🌎 Fluent in English | 🚀 Open to Global Roles</p>
+  <p>📍 Brazil (UTC-3) | 🌎 Fluent in English |  Open to Global Roles</p>
 
   <a href="https://linkedin.com/in/kauan-oliveira-324264378/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -33,7 +33,7 @@ Currently, I'm dedicated to developing, packaging, and commercializing independe
 
 <br/>
 
-### 🚀 Featured Products (K3V Labs)
+###  Featured Products (K3V Labs)
 
 <table>
   <tr>
@@ -64,7 +64,7 @@ Currently, I'm dedicated to developing, packaging, and commercializing independe
 
 <br/>
 
-### 🔬 Systems Engineering & Research
+###  Systems Engineering & Research
 
 I also explore deep systems engineering and distributed architectures through experimental projects:
 
@@ -95,7 +95,7 @@ I also explore deep systems engineering and distributed architectures through ex
 
 <br/>
 
-🌐 Languages Explored & Technical Familiarity
+ Languages Explored & Technical Familiarity
 
 Beyond the languages I actively use, I also explore other programming languages to understand their syntax, paradigms, ecosystems, and technical strengths.
 
@@ -108,7 +108,7 @@ Beyond the languages I actively use, I also explore other programming languages 
 </div>My goal is to build familiarity with different technologies, understand their strengths, and be able to explore and adopt them whenever a project or technical requirement calls for it.
 
 
-### 🧠 Engineering Philosophy
+###  Engineering Philosophy
 
 - **Business Value First:** Code is a tool to solve real problems. I build with a product mindset.
 - **Right Tool for the Job:** Choosing between Go, Rust, or Python based on performance and architectural needs, not hype.
