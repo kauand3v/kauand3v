@@ -27,53 +27,6 @@ Currently operating under the name K3V Labs, this independent software initiativ
 
 Currently, I'm dedicated to developing, packaging, and commercializing independent software products for the international market.
 
--  **K3V Labs:** Building an independent software brand focused on developer tools and infrastructure.
--  **KoreAI:** Developing a multi-agent AI orchestration platform for complex document workflows.
--  **Amphi:** Engineering a cross-platform security and observability core (Linux & Windows).
-
-<br/>
-
-###  Featured Products (K3V Labs)
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3> KoreAI</h3>
-      <b>Multi-Agent AI Orchestration</b><br/>
-      A platform designed for intelligent document analysis and structured workflows. Uses Python, Redis, and Qdrant to orchestrate specialized agents, secure tool execution, and RAG implementations.
-    </td>
-    <td width="50%">
-      <h3> Amphi</h3>
-      <b>Infrastructure Security & Observability</b><br/>
-      A cross-platform (Linux/Windows) operations intelligence tool. Designed to monitor infrastructure behavior, collect telemetry, and provide controlled operational responses.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3> Tenentis-OS</h3>
-      <b>Secure Multi-Tenant SaaS Architecture</b><br/>
-      A backend foundation focused on absolute data isolation. Implements PostgreSQL Row-Level Security (RLS), JSONB dynamic schemas, and a Zero-Trust architecture for B2B applications.
-    </td>
-    <td width="50%">
-      <h3> Lume-Gateway</h3>
-      <b>High-Performance API Gateway</b><br/>
-      A Go-based gateway exploring rate limiting, circuit breakers, and resilient routing. Designed for high-concurrency environments and microservices.
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-###  Systems Engineering & Research
-
-I also explore deep systems engineering and distributed architectures through experimental projects:
-
-- **[TitanDB](https://github.com/kauand3v/titan-db):** A distributed key-value store built from scratch in Go, implementing Raft consensus and custom binary RPC.
-- **[Pulse-Ops](https://github.com/kauand3v/Pulse-Ops):** Real-time operations monitoring using WebSockets, Redis Pub/Sub, and Go.
-- **[LatticeSync](https://github.com/kauand3v/LatticeSync):** Offline-first data synchronization engine using CRDTs (TypeScript).
-- **[KnotPay](https://github.com/kauand3v/KnotPay):** Polyglot event-driven architecture for financial orchestration.
-
-<br/>
 
 ### 🛠️ Core Tech Stack
 
