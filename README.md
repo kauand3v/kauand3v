@@ -61,13 +61,6 @@ Beyond the languages I actively use, I also explore other programming languages 
 </div>My goal is to build familiarity with different technologies, understand their strengths, and be able to explore and adopt them whenever a project or technical requirement calls for it.
 
 
-###  Engineering Philosophy
-
-- **Business Value First:** Code is a tool to solve real problems. I build with a product mindset.
-- **Right Tool for the Job:** Choosing between Go, Rust, or Python based on performance and architectural needs, not hype.
-- **Reliability & Security:** Building systems that fail safely, isolate data, and can be trusted in production.
-- **Continuous Iteration:** Validating hypotheses quickly, learning from failures, and shipping.
-
 <br/>
 
 ### 📊 GitHub Analytics
